@@ -1,0 +1,76 @@
+# European Bank Customer Churn Analytics - Streamlit Theme Configuration
+# Palette: Corporate Navy Blue, Crisp White, and Soft Light Blue
+
+[theme]
+base = "light"
+primaryColor = "#0F3D7A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF6FF"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#1D4ED8"
+borderColor = "#BFDBFE"
+codeTextColor = "#1E293B"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 700
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+greenColor = "#059669"
+redColor = "#DC2626"
+yellowColor = "#D97706"
+orangeColor = "#EA580C"
+blueColor = "#1D4ED8"
+violetColor = "#4F46E5"
+grayColor = "#64748B"
+
+chartCategoricalColors = [
+    "#0F3D7A",
+    "#3B82F6",
+    "#0284C7",
+    "#DC2626",
+    "#059669",
+    "#64748B",
+    "#D97706",
+]
+chartSequentialColors = [
+    "#EFF6FF",
+    "#DBEAFE",
+    "#BFDBFE",
+    "#93C5FD",
+    "#60A5FA",
+    "#3B82F6",
+    "#2563EB",
+    "#1D4ED8",
+    "#1E40AF",
+    "#0F2744",
+]
+
+dataframeBorderColor = "#CBD5E1"
+dataframeHeaderBackgroundColor = "#0F2744"
+dataframeHeaderTextColor = "#FFFFFF"
+
+[theme.sidebar]
+backgroundColor = "#0F2744"
+secondaryBackgroundColor = "#1B3B66"
+codeBackgroundColor = "#1B3B66"
+textColor = "#F8FAFC"
+codeTextColor = "#E2E8F0"
+borderColor = "#2B5284"
+primaryColor = "#2563EB"
+linkColor = "#93C5FD"
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"
